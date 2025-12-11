@@ -12,6 +12,7 @@
 | [**03-Common-Tags**](#03-common-tags)       | **Common Tags**    | Headings, Paragraphs, Links, Lists, Divs. |
 | [**04-Tables**](#04-tables)                 | **Tables**         | Rows, Cols, Headings, Spanning.           |
 | [**05-Forms-Inputs**](#05-forms-inputs)     | **Forms & Inputs** | Inputs, Select, Checkbox, GET vs POST.    |
+| [**06-CSS-Intro**](#06-css-intro)           | **Intro to CSS**   | Inline, Internal, External CSS.           |
 
 ---
 
@@ -921,3 +922,79 @@ Go to folder `04-Tables` to see the code in action!
 ### 📂 Practical Example
 
 Go to folder `05-Forms-Inputs` to see the code in action!
+
+---
+
+# 06-CSS-Intro
+
+## 🎨 Intro to CSS
+
+### 1️⃣ إيه هو CSS؟
+
+**CSS** = **C**ascading **S**tyle **S**heets
+
+- **وظيفته:** تحكم في شكل وتصميم صفحات الويب.
+- **الفرق بينه وبين HTML:**
+  - **HTML** = محتوى الصفحة (الهيكل).
+  - **CSS** = شكل الصفحة (ألوان، خطوط، مساحة، ترتيب...).
+
+### 2️⃣ طرق إضافة CSS
+
+#### **1. Inline CSS**
+
+- بيتكتب جوه العنصر نفسه باستخدام `style attribute`.
+
+```html
+<p style="color:red; font-weight:bold;">Hello World!</p>
+```
+
+#### **2. Internal CSS**
+
+- بيتكتب جوه `<head>` في تاج `<style>`.
+
+```html
+<head>
+  <style>
+    p {
+      color: blue;
+      font-size: 18px;
+    }
+  </style>
+</head>
+```
+
+#### **3. External CSS**
+
+- ملف خارجي بامتداد `.css` وبنربطه بالصفحة.
+
+```html
+<link rel="stylesheet" href="style.css" />
+```
+
+### 3️⃣ مثال بسيط
+
+**HTML:**
+
+```html
+<p class="highlight">Hello with CSS!</p>
+```
+
+**CSS:**
+
+```css
+.highlight {
+  color: blue; /* لون النص */
+  font-weight: bold; /* خط غامق */
+  font-size: 20px; /* حجم الخط */
+  font-family: Arial, sans-serif; /* نوع الخط */
+  background-color: #f0f0f0; /* لون الخلفية */
+  padding: 5px; /* مساحة داخلية */
+  margin: 10px; /* مسافة خارجية */
+  text-align: center; /* محاذاة النص */
+  border: 1px solid #ccc; /* إطار خفيف */
+}
+```
+
+### 📂 Practical Example
+
+Go to folder `06-CSS-Intro` to see the code in action!

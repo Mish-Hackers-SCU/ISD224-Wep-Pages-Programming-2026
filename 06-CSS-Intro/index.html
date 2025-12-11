@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06 - Intro to CSS</title>
+
+    <!-- 2️⃣ Internal CSS -->
+    <style>
+        h1 {
+            color: #333;
+            text-align: center;
+            border-bottom: 3px solid #333;
+            padding-bottom: 10px;
+        }
+        
+        /* Paragraph styling for Internal CSS example */
+        .internal-text {
+            color: green; 
+            font-size: 18px; 
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- 3️⃣ External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎨 Ways to Add CSS</h1>
+
+    <!-- 1️⃣ Inline CSS -->
+    <h3>1. Inline CSS</h3>
+    <p style="color:red; font-weight:bold; background-color: #ffebee; padding: 10px; border: 1px solid red;">
+        Hello World! (I am styled Inline)
+    </p>
+    <hr>
+
+    <!-- 2️⃣ Internal CSS -->
+    <h3>2. Internal CSS</h3>
+    <p class="internal-text">
+        I am styled using Internal CSS (Inside &lt;head&gt;)
+    </p>
+    <hr>
+
+    <!-- 3️⃣ External CSS -->
+    <h3>3. External CSS</h3>
+    <p class="highlight">
+        Hello with CSS! (I am styled External from style.css)
+    </p>
+
+</body>
+</html>

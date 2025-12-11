@@ -1,0 +1,24 @@
+/* 
+   3️⃣ External CSS 
+   Linked via <link rel="stylesheet" href="style.css">
+*/
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+/* Example Class from User */
+.highlight {
+    color: blue;               /* لون النص */
+    font-weight: bold;          /* خط غامق */
+    font-size: 20px;            /* حجم الخط */
+    font-family: Arial, sans-serif; /* نوع الخط */
+    background-color: #e3f2fd; /* لون الخلفية (Light Blue) */
+    padding: 15px;               /* مساحة داخلية */
+    margin: 10px;               /* مسافة خارجية */
+    text-align: center;         /* محاذاة النص */
+    border: 2px solid #007bff;     /* إطار أزرق */
+    border-radius: 8px;         /* حواف دائرية */
+}
